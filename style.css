@@ -1,0 +1,111 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #ffe6f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  position: relative; /* importante para sa absolute positioning ng umiilag na button */
+}
+
+h1 {
+  margin-bottom: 20px;
+  color: #ff1a75;
+}
+
+.btn-group {
+  margin-top: 20px;
+}
+
+.btn, #noBtn {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.btn {
+  background: #ff4d94;
+  color: white;
+  text-decoration: none;
+}
+
+.btn:hover {
+  background: #ff1a75;
+}
+
+#noBtn {
+  background: #999;
+  color: white;
+  position: absolute; /* para mailipat siya kung saan-saan */
+}
+.gcash-box {
+  margin: 20px auto;
+  padding: 20px;
+  background: #ffebf2;
+  border-radius: 15px;
+  border: 2px dashed #ff4d94;
+  text-align: left;
+  display: inline-block;
+}
+
+.gcash-box h2 {
+  font-size: 18px;
+  color: #333;
+  margin: 10px 0;
+}
+
+.gcash-box span {
+  color: #ff1a75;
+  font-weight: bold;
+}
+
+.note {
+  margin-top: 20px;
+  font-style: italic;
+  color: #777;
+}
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: 2px solid #ff4d94;
+  margin-top: 15px;
+  font-size: 16px;
+  text-align: center;
+}
+
+#sendBtn {
+  margin-left: 10px;
+  padding: 10px 20px;
+  background: #ff4d94;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+#sendBtn:hover {
+  background: #ff1a75;
+}
+
+#response {
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 18px;
+  color: #ff1a75;
+}
